@@ -1,0 +1,28 @@
+{
+  "utc": "2026-12-01T02:45:26.853873+00:00",
+  "success": true,
+  "initial": false,
+  "added": [],
+  "removed": [],
+  "changed": [
+    "pub-jwb-130_S_105_VIDEO",
+    "pub-jwb-130_S_5_VIDEO",
+    "pub-sjjm_S_507_VIDEO",
+    "pub-sjjm_S_516_VIDEO",
+    "pub-sjjm_S_546_VIDEO",
+    "pub-sjjm_S_571_VIDEO",
+    "pub-sjjm_S_574_VIDEO",
+    "pub-sjjm_S_607_VIDEO",
+    "pub-sjjm_S_609_VIDEO",
+    "pub-sjjm_S_639_VIDEO",
+    "pub-sjjm_S_658_VIDEO",
+    "pub-sjjm_S_661_VIDEO"
+  ],
+  "new_categories": [],
+  "removed_categories": [],
+  "changed_showcases": [
+    "FeaturedLibraryVideos"
+  ],
+  "total_videos": 4101,
+  "total_categories": 175
+}
