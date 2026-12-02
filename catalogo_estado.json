@@ -2174,6 +2174,15 @@
         "Jóvenes / Progreso espiritual"
       ]
     },
+    "pub-jwb-145_S_7_VIDEO": {
+      "title": "“Las obras de tus manos” nos llenan de alegría",
+      "url": "https://cfp2.jw-cdn.org/a/a13dbf/2/o/jwb-145_S_07_r720P.mp4",
+      "quality": "720p",
+      "categories": [
+        "JW Broadcasting / Noticias y anuncios",
+        "Qué hacemos / Obras de construcción"
+      ]
+    },
     "docid-1112024060_S_1_VIDEO": {
       "title": "2026 | Informe 6 del Cuerpo Gobernante",
       "url": "https://cfp2.jw-cdn.org/a/2c7ed8/4/o/1112024060_S_cnt_1_r720P.mp4",
@@ -34806,6 +34815,10 @@
       }
     ],
     "LatestVideos": [
+      {
+        "id": "pub-jwb-145_S_7_VIDEO",
+        "title": "“Las obras de tus manos” nos llenan de alegría"
+      },
       {
         "id": "pub-jwbvod26_S_51_VIDEO",
         "title": "Jacob Rumph: Jehová seguirá apoyándote (Heb. 13:5)"
