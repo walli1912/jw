@@ -1,8 +1,8 @@
 #EXTM3U size="medium"
-#EXTINF:0 type="playlist" description="Cantidad: 261",JW Broadcasting
+#EXTINF:0 type="playlist" description="Cantidad: 262",JW Broadcasting
 #EXTSIZE: Medium
 https://walli1912.github.io/jw/listas/VODStudio.m3u
-#EXTINF:0 type="playlist" description="Cantidad: 151",Niños
+#EXTINF:0 type="playlist" description="Cantidad: 152",Niños
 #EXTSIZE: Medium
 https://walli1912.github.io/jw/listas/VODChildren.m3u
 #EXTINF:0 type="playlist" description="Cantidad: 78",Jóvenes
@@ -11,13 +11,13 @@ https://walli1912.github.io/jw/listas/VODTeenagers.m3u
 #EXTINF:0 type="playlist" description="Cantidad: 65",Familia
 #EXTSIZE: Medium
 https://walli1912.github.io/jw/listas/VODFamily.m3u
-#EXTINF:0 type="playlist" description="Cantidad: 1213",Programas espirituales
+#EXTINF:0 type="playlist" description="Cantidad: 1214",Programas espirituales
 #EXTSIZE: Medium
 https://walli1912.github.io/jw/listas/VODProgramsEvents.m3u
 #EXTINF:0 type="playlist" description="Cantidad: 174",Qué hacemos
 #EXTSIZE: Medium
 https://walli1912.github.io/jw/listas/VODOurActivities.m3u
-#EXTINF:0 type="playlist" description="Cantidad: 376",Nuestras reuniones y ministerio
+#EXTINF:0 type="playlist" description="Cantidad: 375",Nuestras reuniones y ministerio
 #EXTSIZE: Medium
 https://walli1912.github.io/jw/listas/VODMinistry.m3u
 #EXTINF:0 type="playlist" description="Cantidad: 163",Nuestra organización
@@ -29,7 +29,7 @@ https://walli1912.github.io/jw/listas/VODBible.m3u
 #EXTINF:0 type="playlist" description="Cantidad: 63",Producciones audiovisuales
 #EXTSIZE: Medium
 https://walli1912.github.io/jw/listas/VODMovies.m3u
-#EXTINF:0 type="playlist" description="Cantidad: 728",Series
+#EXTINF:0 type="playlist" description="Cantidad: 729",Series
 #EXTSIZE: Medium
 https://walli1912.github.io/jw/listas/VODSeries.m3u
 #EXTINF:0 type="playlist" description="Cantidad: 433",Música
@@ -38,6 +38,6 @@ https://walli1912.github.io/jw/listas/VODMusicVideos.m3u
 #EXTINF:0 type="playlist" description="Cantidad: 359",Entrevistas y experiencias
 #EXTSIZE: Medium
 https://walli1912.github.io/jw/listas/VODIntExp.m3u
-#EXTINF:0 type="playlist" description="Cantidad: 838",Videos con audiodescripciones
+#EXTINF:0 type="playlist" description="Cantidad: 840",Videos con audiodescripciones
 #EXTSIZE: Medium
 https://walli1912.github.io/jw/listas/VODAudioDescriptions.m3u

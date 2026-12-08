@@ -1,11 +1,11 @@
 #EXTM3U size="medium"
-#EXTINF:0 type="playlist" description="Cantidad: 13",Reuniones semanales
+#EXTINF:0 type="playlist" description="Cantidad: 12",Reuniones semanales
 #EXTSIZE: Medium
 https://walli1912.github.io/jw/listas/VODMidweekMeetingAD.m3u
 #EXTINF:0 type="playlist" description="Cantidad: 6",Las buenas noticias según Jesús
 #EXTSIZE: Medium
 https://walli1912.github.io/jw/listas/SeriesGoodNewsAD.m3u
-#EXTINF:0 type="playlist" description="Cantidad: 61",JW Broadcasting
+#EXTINF:0 type="playlist" description="Cantidad: 62",JW Broadcasting
 #EXTSIZE: Medium
 https://walli1912.github.io/jw/listas/VODStudioAD.m3u
 #EXTINF:0 type="playlist" description="Cantidad: 3",Un día en la vida de...
@@ -77,7 +77,7 @@ https://walli1912.github.io/jw/listas/VODOriginalSongsAD.m3u
 #EXTINF:0 type="playlist" description="Cantidad: 10",Qué hacemos
 #EXTSIZE: Medium
 https://walli1912.github.io/jw/listas/VODOurActivitiesAD.m3u
-#EXTINF:0 type="playlist" description="Cantidad: 7",Del pasado al presente
+#EXTINF:0 type="playlist" description="Cantidad: 8",Del pasado al presente
 #EXTSIZE: Medium
 https://walli1912.github.io/jw/listas/SeriesOurHistoryAD.m3u
 #EXTINF:0 type="playlist" description="Cantidad: 8",Nuestras reuniones y ministerio

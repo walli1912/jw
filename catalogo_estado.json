@@ -703,13 +703,14 @@
     }
   },
   "videos": {
-    "pub-jwb-143_S_1_VIDEO": {
-      "title": "JW Broadcasting: Noviembre de 2026",
-      "url": "https://cfp2.jw-cdn.org/a/0d6a95c3/3/o/jwb-143_S_01_r720P.mp4",
+    "pub-jwb-144_S_1_VIDEO": {
+      "title": "JW Broadcasting: Diciembre de 2026 (graduación de la clase 160 de la Escuela de Galaad)",
+      "url": "https://cfp2.jw-cdn.org/a/d761a1d/1/o/jwb-144_S_01_r720P.mp4",
       "quality": "720p",
       "categories": [
         "JW Broadcasting / Destacados",
-        "JW Broadcasting / Programas mensuales"
+        "JW Broadcasting / Programas mensuales",
+        "Programas espirituales / Graduación de Galaad"
       ]
     },
     "docid-1112024071_S_1_VIDEO": {
@@ -718,8 +719,15 @@
       "quality": "720p",
       "categories": [
         "JW Broadcasting / Destacados",
-        "JW Broadcasting / Noticias y anuncios",
-        "Nuestras reuniones y ministerio / Reuniones semanales"
+        "JW Broadcasting / Noticias y anuncios"
+      ]
+    },
+    "pub-jwb-143_S_1_VIDEO": {
+      "title": "JW Broadcasting: Noviembre de 2026",
+      "url": "https://cfp2.jw-cdn.org/a/0d6a95c3/3/o/jwb-143_S_01_r720P.mp4",
+      "quality": "720p",
+      "categories": [
+        "JW Broadcasting / Programas mensuales"
       ]
     },
     "pub-jwb-142_S_1_VIDEO": {
@@ -2838,6 +2846,15 @@
       "categories": [
         "JW Broadcasting / Noticias y anuncios",
         "Qué hacemos / Labores de socorro"
+      ]
+    },
+    "pub-pk_S_62_VIDEO": {
+      "title": "Hazte amigo de Jehová | Avance: No tengas miedo",
+      "url": "https://cfp2.jw-cdn.org/a/163bbdd/1/o/pk_S_062_r720P.mp4",
+      "quality": "720p",
+      "categories": [
+        "Niños / Videos educativos",
+        "Series / Hazte amigo de Jehová (videos)"
       ]
     },
     "pub-ljf_S_11_VIDEO": {
@@ -16487,14 +16504,14 @@
         "Qué hacemos / Eventos especiales"
       ]
     },
-    "pub-nwtsv_S_260_VIDEO": {
-      "title": "Información sobre Ezequiel",
-      "url": "https://cfp2.jw-cdn.org/a/7ce052/2/o/nwtsv_S_260_r720P.mp4",
+    "pub-jwb_S_201903_3_VIDEO": {
+      "title": "Seamos neutrales en los eventos públicos",
+      "url": "https://cfp2.jw-cdn.org/a/d4517d9/2/o/jwb_S_201903_03_r720P.mp4",
       "quality": "720p",
       "categories": [
-        "La Biblia / Libros de la Biblia",
+        "La Biblia / Siga los consejos de la Biblia",
         "Nuestras reuniones y ministerio / Reuniones semanales",
-        "Series / Información sobre los libros de la Biblia"
+        "Series / Seamos valientes al andar con Dios (videos)"
       ]
     },
     "pub-imv_S_5_VIDEO": {
@@ -19792,7 +19809,7 @@
     },
     "pub-jwb-115_S_7_VIDEO": {
       "title": "Del pasado al presente: Películas y videos para enseñar",
-      "url": "https://cfp2.jw-cdn.org/a/1fe147/1/o/jwb-115_S_07_r720P.mp4",
+      "url": "https://cfp2.jw-cdn.org/a/1fe147/2/o/jwb-115_S_07_r720P.mp4",
       "quality": "720p",
       "categories": [
         "Nuestra organización / Historia",
@@ -20454,6 +20471,15 @@
     "pub-nwtsv_S_250_VIDEO": {
       "title": "Información sobre Lamentaciones",
       "url": "https://cfp2.jw-cdn.org/a/02e04c6/2/o/nwtsv_S_250_r720P.mp4",
+      "quality": "720p",
+      "categories": [
+        "La Biblia / Libros de la Biblia",
+        "Series / Información sobre los libros de la Biblia"
+      ]
+    },
+    "pub-nwtsv_S_260_VIDEO": {
+      "title": "Información sobre Ezequiel",
+      "url": "https://cfp2.jw-cdn.org/a/7ce052/2/o/nwtsv_S_260_r720P.mp4",
       "quality": "720p",
       "categories": [
         "La Biblia / Libros de la Biblia",
@@ -21526,15 +21552,6 @@
       "quality": "720p",
       "categories": [
         "La Biblia / Siga los consejos de la Biblia"
-      ]
-    },
-    "pub-jwb_S_201903_3_VIDEO": {
-      "title": "Seamos neutrales en los eventos públicos",
-      "url": "https://cfp2.jw-cdn.org/a/d4517d9/2/o/jwb_S_201903_03_r720P.mp4",
-      "quality": "720p",
-      "categories": [
-        "La Biblia / Siga los consejos de la Biblia",
-        "Series / Seamos valientes al andar con Dios (videos)"
       ]
     },
     "pub-mwbv_S_201909_7_VIDEO": {
@@ -28031,78 +28048,6 @@
         "Entrevistas y experiencias / De nuestros archivos"
       ]
     },
-    "pub-sjjm_S_565_VIDEO": {
-      "title": "65. Lucha por progresar (con audiodescripciones)",
-      "url": "https://cfp2.jw-cdn.org/a/85c150/1/o/sjjm_S_565_r720P.mp4",
-      "quality": "720p",
-      "categories": [
-        "Videos con audiodescripciones / Cantemos con gozo (para las reuniones)",
-        "Videos con audiodescripciones / Reuniones semanales"
-      ]
-    },
-    "pub-nwtsv_S_265_VIDEO": {
-      "title": "Información sobre Ezequiel (con audiodescripciones)",
-      "url": "https://cfp2.jw-cdn.org/a/d2a279/1/o/nwtsv_S_265_r720P.mp4",
-      "quality": "720p",
-      "categories": [
-        "Videos con audiodescripciones / Información sobre los libros de la Biblia",
-        "Videos con audiodescripciones / Reuniones semanales"
-      ]
-    },
-    "pub-sjjm_S_563_VIDEO": {
-      "title": "63. ¡Soy testigo de Jehová! (con audiodescripciones)",
-      "url": "https://cfp2.jw-cdn.org/a/d047c93/1/o/sjjm_S_563_r720P.mp4",
-      "quality": "720p",
-      "categories": [
-        "Videos con audiodescripciones / Cantemos con gozo (para las reuniones)",
-        "Videos con audiodescripciones / Reuniones semanales"
-      ]
-    },
-    "docid-1112024071_S_123_VIDEO": {
-      "title": "2026 | Informe 7 del Cuerpo Gobernante (con audiodescripciones)",
-      "url": "https://cfp2.jw-cdn.org/a/ee6954e/3/o/1112024071_S_cnt_123_r720P.mp4",
-      "quality": "720p",
-      "categories": [
-        "Videos con audiodescripciones / JW Broadcasting",
-        "Videos con audiodescripciones / Reuniones semanales"
-      ]
-    },
-    "pub-jwbai_S_201509_101_VIDEO": {
-      "title": "Aprovecha al máximo tu soltería (con audiodescripciones)",
-      "url": "https://cfp2.jw-cdn.org/a/58fb808/1/o/jwbai_S_201509_101_r720P.mp4",
-      "quality": "720p",
-      "categories": [
-        "Videos con audiodescripciones / Reuniones semanales",
-        "Videos con audiodescripciones / Siga los consejos de la Biblia"
-      ]
-    },
-    "pub-sjjm_S_634_VIDEO": {
-      "title": "134. Los hijos son un regalo de Dios (con audiodescripciones)",
-      "url": "https://cfp2.jw-cdn.org/a/cdb54a/1/o/sjjm_S_634_r720P.mp4",
-      "quality": "720p",
-      "categories": [
-        "Videos con audiodescripciones / Cantemos con gozo (para las reuniones)",
-        "Videos con audiodescripciones / Reuniones semanales"
-      ]
-    },
-    "pub-sjjm_S_522_VIDEO": {
-      "title": "22. ¡Que venga el Reino que Dios ha establecido! (con audiodescripciones)",
-      "url": "https://cfp2.jw-cdn.org/a/22d109/2/o/sjjm_S_522_r720P.mp4",
-      "quality": "720p",
-      "categories": [
-        "Videos con audiodescripciones / Cantemos con gozo (para las reuniones)",
-        "Videos con audiodescripciones / Reuniones semanales"
-      ]
-    },
-    "pub-sjjm_S_624_VIDEO": {
-      "title": "124. Siempre fieles y leales (con audiodescripciones)",
-      "url": "https://cfp2.jw-cdn.org/a/12fc65a/1/o/sjjm_S_624_r720P.mp4",
-      "quality": "720p",
-      "categories": [
-        "Videos con audiodescripciones / Cantemos con gozo (para las reuniones)",
-        "Videos con audiodescripciones / Reuniones semanales"
-      ]
-    },
     "pub-sjjm_S_571_VIDEO": {
       "title": "71. ¡Somos los guerreros de Jehová! (con audiodescripciones)",
       "url": "https://cfp2.jw-cdn.org/a/3bb4ee9/1/o/sjjm_S_571_r720P.mp4",
@@ -28142,6 +28087,70 @@
     "pub-sjjm_S_639_VIDEO": {
       "title": "139. ¿Te ves en el nuevo mundo? (con audiodescripciones)",
       "url": "https://cfp2.jw-cdn.org/a/4b291d/1/o/sjjm_S_639_r720P.mp4",
+      "quality": "720p",
+      "categories": [
+        "Videos con audiodescripciones / Cantemos con gozo (para las reuniones)",
+        "Videos con audiodescripciones / Reuniones semanales"
+      ]
+    },
+    "pub-sjjm_S_549_VIDEO": {
+      "title": "49. Alegremos el corazón de Jehová (con audiodescripciones)",
+      "url": "https://cfp2.jw-cdn.org/a/9b2bec/1/o/sjjm_S_549_r720P.mp4",
+      "quality": "720p",
+      "categories": [
+        "Videos con audiodescripciones / Cantemos con gozo (para las reuniones)",
+        "Videos con audiodescripciones / Reuniones semanales"
+      ]
+    },
+    "pub-sjjm_S_653_VIDEO": {
+      "title": "153. Por ti seré valiente (con audiodescripciones)",
+      "url": "https://cfp2.jw-cdn.org/a/94125b/1/o/sjjm_S_653_r720P.mp4",
+      "quality": "720p",
+      "categories": [
+        "Videos con audiodescripciones / Cantemos con gozo (para las reuniones)",
+        "Videos con audiodescripciones / Reuniones semanales"
+      ]
+    },
+    "pub-jwb_S_201903_103_VIDEO": {
+      "title": "Seamos neutrales en los eventos públicos (con audiodescripciones)",
+      "url": "https://cfp2.jw-cdn.org/a/d58298b/1/o/jwb_S_201903_103_r720P.mp4",
+      "quality": "720p",
+      "categories": [
+        "Videos con audiodescripciones / Reuniones semanales",
+        "Videos con audiodescripciones / Seamos valientes al andar con Dios (videos)",
+        "Videos con audiodescripciones / Siga los consejos de la Biblia"
+      ]
+    },
+    "pub-jwb_S_202005_103_VIDEO": {
+      "title": "Aprendamos de ellos: Samuel (con audiodescripciones)",
+      "url": "https://cfp2.jw-cdn.org/a/77510bd/1/o/jwb_S_202005_103_r720P.mp4",
+      "quality": "720p",
+      "categories": [
+        "Videos con audiodescripciones / Aprendamos de ellos",
+        "Videos con audiodescripciones / Reuniones semanales"
+      ]
+    },
+    "pub-sjjm_S_633_VIDEO": {
+      "title": "133. Sirvamos a Jehová en nuestra juventud (con audiodescripciones)",
+      "url": "https://cfp2.jw-cdn.org/a/024ad0/1/o/sjjm_S_633_r720P.mp4",
+      "quality": "720p",
+      "categories": [
+        "Videos con audiodescripciones / Cantemos con gozo (para las reuniones)",
+        "Videos con audiodescripciones / Reuniones semanales"
+      ]
+    },
+    "pub-sjjm_S_643_VIDEO": {
+      "title": "143. ¡Hay que seguir vigilantes! (con audiodescripciones)",
+      "url": "https://cfp2.jw-cdn.org/a/f1ed4b/1/o/sjjm_S_643_r720P.mp4",
+      "quality": "720p",
+      "categories": [
+        "Videos con audiodescripciones / Cantemos con gozo (para las reuniones)",
+        "Videos con audiodescripciones / Reuniones semanales"
+      ]
+    },
+    "pub-sjjm_S_654_VIDEO": {
+      "title": "154. Un amor sin final (con audiodescripciones)",
+      "url": "https://cfp2.jw-cdn.org/a/2807790/1/o/sjjm_S_654_r720P.mp4",
       "quality": "720p",
       "categories": [
         "Videos con audiodescripciones / Cantemos con gozo (para las reuniones)",
@@ -28203,6 +28212,22 @@
       "categories": [
         "Videos con audiodescripciones / Asamblea regional 2026 | Felices para siempre",
         "Videos con audiodescripciones / Las buenas noticias según Jesús"
+      ]
+    },
+    "pub-jwb-144_S_101_VIDEO": {
+      "title": "JW Broadcasting: Diciembre de 2026 (graduación de la clase 160 de la Escuela de Galaad) (con audiodescripciones)",
+      "url": "https://cfp2.jw-cdn.org/a/a448c21/1/o/jwb-144_S_101_r720P.mp4",
+      "quality": "720p",
+      "categories": [
+        "Videos con audiodescripciones / JW Broadcasting"
+      ]
+    },
+    "docid-1112024071_S_123_VIDEO": {
+      "title": "2026 | Informe 7 del Cuerpo Gobernante (con audiodescripciones)",
+      "url": "https://cfp2.jw-cdn.org/a/ee6954e/3/o/1112024071_S_cnt_123_r720P.mp4",
+      "quality": "720p",
+      "categories": [
+        "Videos con audiodescripciones / JW Broadcasting"
       ]
     },
     "pub-jwb-143_S_102_VIDEO": {
@@ -28759,15 +28784,6 @@
         "Videos con audiodescripciones / Siga los consejos de la Biblia"
       ]
     },
-    "pub-jwb_S_201903_103_VIDEO": {
-      "title": "Seamos neutrales en los eventos públicos (con audiodescripciones)",
-      "url": "https://cfp2.jw-cdn.org/a/d58298b/1/o/jwb_S_201903_103_r720P.mp4",
-      "quality": "720p",
-      "categories": [
-        "Videos con audiodescripciones / Seamos valientes al andar con Dios (videos)",
-        "Videos con audiodescripciones / Siga los consejos de la Biblia"
-      ]
-    },
     "pub-jwbcov_S_201505_104_VIDEO": {
       "title": "Jesús “vino a buscar y a salvar lo que estaba perdido” (con audiodescripciones)",
       "url": "https://cfp2.jw-cdn.org/a/baabbac/2/o/jwbcov_S_201505_104_r720P.mp4",
@@ -28948,6 +28964,14 @@
     "pub-jwbcov_S_201505_108_VIDEO": {
       "title": "Sigamos a Cristo, pero no \"de lejos\" (con audiodescripciones)",
       "url": "https://cfp2.jw-cdn.org/a/498c64/1/o/jwbcov_S_201505_108_r720P.mp4",
+      "quality": "720p",
+      "categories": [
+        "Videos con audiodescripciones / Siga los consejos de la Biblia"
+      ]
+    },
+    "pub-jwbai_S_201509_101_VIDEO": {
+      "title": "Aprovecha al máximo tu soltería (con audiodescripciones)",
+      "url": "https://cfp2.jw-cdn.org/a/58fb808/1/o/jwbai_S_201509_101_r720P.mp4",
       "quality": "720p",
       "categories": [
         "Videos con audiodescripciones / Siga los consejos de la Biblia"
@@ -30363,6 +30387,14 @@
         "Videos con audiodescripciones / Información sobre los libros de la Biblia"
       ]
     },
+    "pub-nwtsv_S_265_VIDEO": {
+      "title": "Información sobre Ezequiel (con audiodescripciones)",
+      "url": "https://cfp2.jw-cdn.org/a/d2a279/1/o/nwtsv_S_265_r720P.mp4",
+      "quality": "720p",
+      "categories": [
+        "Videos con audiodescripciones / Información sobre los libros de la Biblia"
+      ]
+    },
     "pub-mwbv_S_202607_102_VIDEO": {
       "title": "“El hierro afila el hierro”: Usemos bien jw.org (fragmento) (con audiodescripciones)",
       "url": "https://cfp2.jw-cdn.org/a/73ca96/1/o/mwbv_S_202607_102_r720P.mp4",
@@ -30434,14 +30466,6 @@
       "categories": [
         "Videos con audiodescripciones / Aprendamos de ellos",
         "Videos con audiodescripciones / Seamos valientes al andar con Dios (videos)"
-      ]
-    },
-    "pub-jwb_S_202005_103_VIDEO": {
-      "title": "Aprendamos de ellos: Samuel (con audiodescripciones)",
-      "url": "https://cfp2.jw-cdn.org/a/77510bd/1/o/jwb_S_202005_103_r720P.mp4",
-      "quality": "720p",
-      "categories": [
-        "Videos con audiodescripciones / Aprendamos de ellos"
       ]
     },
     "pub-jwb_S_202104_104_VIDEO": {
@@ -31017,6 +31041,14 @@
     "pub-jwb-123_S_107_VIDEO": {
       "title": "Del pasado al presente: Los misioneros (con audiodescripciones)",
       "url": "https://cfp2.jw-cdn.org/a/a10b682/2/o/jwb-123_S_107_r720P.mp4",
+      "quality": "720p",
+      "categories": [
+        "Videos con audiodescripciones / Del pasado al presente"
+      ]
+    },
+    "pub-jwb-115_S_107_VIDEO": {
+      "title": "Del pasado al presente: Películas y videos para enseñar (con audiodescripciones)",
+      "url": "https://cfp2.jw-cdn.org/a/de36654/1/o/jwb-115_S_107_r720P.mp4",
       "quality": "720p",
       "categories": [
         "Videos con audiodescripciones / Del pasado al presente"
@@ -31879,6 +31911,14 @@
         "Videos con audiodescripciones / Cantemos con gozo (para las reuniones)"
       ]
     },
+    "pub-sjjm_S_522_VIDEO": {
+      "title": "22. ¡Que venga el Reino que Dios ha establecido! (con audiodescripciones)",
+      "url": "https://cfp2.jw-cdn.org/a/22d109/2/o/sjjm_S_522_r720P.mp4",
+      "quality": "720p",
+      "categories": [
+        "Videos con audiodescripciones / Cantemos con gozo (para las reuniones)"
+      ]
+    },
     "pub-sjjm_S_523_VIDEO": {
       "title": "23. Jehová ha empezado su gobierno (con audiodescripciones)",
       "url": "https://cfp2.jw-cdn.org/a/f94059/1/o/sjjm_S_523_r720P.mp4",
@@ -32079,14 +32119,6 @@
         "Videos con audiodescripciones / Cantemos con gozo (para las reuniones)"
       ]
     },
-    "pub-sjjm_S_549_VIDEO": {
-      "title": "49. Alegremos el corazón de Jehová (con audiodescripciones)",
-      "url": "https://cfp2.jw-cdn.org/a/9b2bec/1/o/sjjm_S_549_r720P.mp4",
-      "quality": "720p",
-      "categories": [
-        "Videos con audiodescripciones / Cantemos con gozo (para las reuniones)"
-      ]
-    },
     "pub-sjjm_S_550_VIDEO": {
       "title": "50. Mi oración de dedicación (con audiodescripciones)",
       "url": "https://cfp2.jw-cdn.org/a/84f2d20/1/o/sjjm_S_550_r720P.mp4",
@@ -32191,9 +32223,25 @@
         "Videos con audiodescripciones / Cantemos con gozo (para las reuniones)"
       ]
     },
+    "pub-sjjm_S_563_VIDEO": {
+      "title": "63. ¡Soy testigo de Jehová! (con audiodescripciones)",
+      "url": "https://cfp2.jw-cdn.org/a/d047c93/1/o/sjjm_S_563_r720P.mp4",
+      "quality": "720p",
+      "categories": [
+        "Videos con audiodescripciones / Cantemos con gozo (para las reuniones)"
+      ]
+    },
     "pub-sjjm_S_564_VIDEO": {
       "title": "64. Participemos con gozo en la cosecha (con audiodescripciones)",
       "url": "https://cfp2.jw-cdn.org/a/2f8f98/1/o/sjjm_S_564_r720P.mp4",
+      "quality": "720p",
+      "categories": [
+        "Videos con audiodescripciones / Cantemos con gozo (para las reuniones)"
+      ]
+    },
+    "pub-sjjm_S_565_VIDEO": {
+      "title": "65. Lucha por progresar (con audiodescripciones)",
+      "url": "https://cfp2.jw-cdn.org/a/85c150/1/o/sjjm_S_565_r720P.mp4",
       "quality": "720p",
       "categories": [
         "Videos con audiodescripciones / Cantemos con gozo (para las reuniones)"
@@ -32655,6 +32703,14 @@
         "Videos con audiodescripciones / Cantemos con gozo (para las reuniones)"
       ]
     },
+    "pub-sjjm_S_624_VIDEO": {
+      "title": "124. Siempre fieles y leales (con audiodescripciones)",
+      "url": "https://cfp2.jw-cdn.org/a/12fc65a/1/o/sjjm_S_624_r720P.mp4",
+      "quality": "720p",
+      "categories": [
+        "Videos con audiodescripciones / Cantemos con gozo (para las reuniones)"
+      ]
+    },
     "pub-sjjm_S_625_VIDEO": {
       "title": "125. Felices los misericordiosos (con audiodescripciones)",
       "url": "https://cfp2.jw-cdn.org/a/bf2e3c/1/o/sjjm_S_625_r720P.mp4",
@@ -32719,9 +32775,9 @@
         "Videos con audiodescripciones / Cantemos con gozo (para las reuniones)"
       ]
     },
-    "pub-sjjm_S_633_VIDEO": {
-      "title": "133. Sirvamos a Jehová en nuestra juventud (con audiodescripciones)",
-      "url": "https://cfp2.jw-cdn.org/a/024ad0/1/o/sjjm_S_633_r720P.mp4",
+    "pub-sjjm_S_634_VIDEO": {
+      "title": "134. Los hijos son un regalo de Dios (con audiodescripciones)",
+      "url": "https://cfp2.jw-cdn.org/a/cdb54a/1/o/sjjm_S_634_r720P.mp4",
       "quality": "720p",
       "categories": [
         "Videos con audiodescripciones / Cantemos con gozo (para las reuniones)"
@@ -32778,14 +32834,6 @@
     "pub-sjjm_S_642_VIDEO": {
       "title": "142. Aferrémonos a nuestra esperanza (con audiodescripciones)",
       "url": "https://cfp2.jw-cdn.org/a/892563/1/o/sjjm_S_642_r720P.mp4",
-      "quality": "720p",
-      "categories": [
-        "Videos con audiodescripciones / Cantemos con gozo (para las reuniones)"
-      ]
-    },
-    "pub-sjjm_S_643_VIDEO": {
-      "title": "143. ¡Hay que seguir vigilantes! (con audiodescripciones)",
-      "url": "https://cfp2.jw-cdn.org/a/f1ed4b/1/o/sjjm_S_643_r720P.mp4",
       "quality": "720p",
       "categories": [
         "Videos con audiodescripciones / Cantemos con gozo (para las reuniones)"
@@ -32858,22 +32906,6 @@
     "pub-sjjm_S_652_VIDEO": {
       "title": "152. Un lugar que te honrará (con audiodescripciones)",
       "url": "https://cfp2.jw-cdn.org/a/89abd8/1/o/sjjm_S_652_r720P.mp4",
-      "quality": "720p",
-      "categories": [
-        "Videos con audiodescripciones / Cantemos con gozo (para las reuniones)"
-      ]
-    },
-    "pub-sjjm_S_653_VIDEO": {
-      "title": "153. Por ti seré valiente (con audiodescripciones)",
-      "url": "https://cfp2.jw-cdn.org/a/94125b/1/o/sjjm_S_653_r720P.mp4",
-      "quality": "720p",
-      "categories": [
-        "Videos con audiodescripciones / Cantemos con gozo (para las reuniones)"
-      ]
-    },
-    "pub-sjjm_S_654_VIDEO": {
-      "title": "154. Un amor sin final (con audiodescripciones)",
-      "url": "https://cfp2.jw-cdn.org/a/2807790/1/o/sjjm_S_654_r720P.mp4",
       "quality": "720p",
       "categories": [
         "Videos con audiodescripciones / Cantemos con gozo (para las reuniones)"
@@ -34810,11 +34842,19 @@
   "showcases": {
     "FeaturedLibraryVideos": [
       {
-        "id": "docid-502100025_S_1_VIDEO",
-        "title": "¿Qué opinas de las personas mayores?"
+        "id": "pub-jwb-087_S_6_VIDEO",
+        "title": "DeJanerio Brown: El dolor no me quita la esperanza"
       }
     ],
     "LatestVideos": [
+      {
+        "id": "pub-pk_S_62_VIDEO",
+        "title": "Hazte amigo de Jehová | Avance: No tengas miedo"
+      },
+      {
+        "id": "pub-jwb-144_S_1_VIDEO",
+        "title": "JW Broadcasting: Diciembre de 2026 (graduación de la clase 160 de la Escuela de Galaad)"
+      },
       {
         "id": "pub-jwb-145_S_7_VIDEO",
         "title": "“Las obras de tus manos” nos llenan de alegría"

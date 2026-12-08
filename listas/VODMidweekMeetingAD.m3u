@@ -1,20 +1,4 @@
 #EXTM3U size="medium"
-#EXTINF:0 type="video" tvg-logo="https://cms-imgp.jw-cdn.org/img/p/sjjm/univ/art/sjjm_univ_wss_565_sm.jpg",65. Lucha por progresar (con audiodescripciones)
-https://cfp2.jw-cdn.org/a/85c150/1/o/sjjm_S_565_r720P.mp4
-#EXTINF:0 type="video" tvg-logo="https://cms-imgp.jw-cdn.org/img/p/nwtsv/univ/art/nwtsv_univ_wss_265_sm.jpg",Información sobre Ezequiel (con audiodescripciones)
-https://cfp2.jw-cdn.org/a/d2a279/1/o/nwtsv_S_265_r720P.mp4
-#EXTINF:0 type="video" tvg-logo="https://cms-imgp.jw-cdn.org/img/p/sjjm/univ/art/sjjm_univ_wss_563_sm.jpg",63. ¡Soy testigo de Jehová! (con audiodescripciones)
-https://cfp2.jw-cdn.org/a/d047c93/1/o/sjjm_S_563_r720P.mp4
-#EXTINF:0 type="video" tvg-logo="https://cms-imgp.jw-cdn.org/img/p/1112024071/univ/art/1112024071_univ_wss_123_sm.jpg",2026 | Informe 7 del Cuerpo Gobernante (con audiodescripciones)
-https://cfp2.jw-cdn.org/a/ee6954e/3/o/1112024071_S_cnt_123_r720P.mp4
-#EXTINF:0 type="video" tvg-logo="https://cms-imgp.jw-cdn.org/img/p/jwbai/201509/univ/art/jwbai_univ_201509_wss_101_sm.jpg",Aprovecha al máximo tu soltería (con audiodescripciones)
-https://cfp2.jw-cdn.org/a/58fb808/1/o/jwbai_S_201509_101_r720P.mp4
-#EXTINF:0 type="video" tvg-logo="https://cms-imgp.jw-cdn.org/img/p/sjjm/univ/art/sjjm_univ_wss_634_sm.jpg",134. Los hijos son un regalo de Dios (con audiodescripciones)
-https://cfp2.jw-cdn.org/a/cdb54a/1/o/sjjm_S_634_r720P.mp4
-#EXTINF:0 type="video" tvg-logo="https://cms-imgp.jw-cdn.org/img/p/sjjm/univ/art/sjjm_univ_wss_522_sm.jpg",22. ¡Que venga el Reino que Dios ha establecido! (con audiodescripciones)
-https://cfp2.jw-cdn.org/a/22d109/2/o/sjjm_S_522_r720P.mp4
-#EXTINF:0 type="video" tvg-logo="https://cms-imgp.jw-cdn.org/img/p/sjjm/univ/art/sjjm_univ_wss_624_sm.jpg",124. Siempre fieles y leales (con audiodescripciones)
-https://cfp2.jw-cdn.org/a/12fc65a/1/o/sjjm_S_624_r720P.mp4
 #EXTINF:0 type="video" tvg-logo="https://cms-imgp.jw-cdn.org/img/p/sjjm/univ/art/sjjm_univ_wss_571_sm.jpg",71. ¡Somos los guerreros de Jehová! (con audiodescripciones)
 https://cfp2.jw-cdn.org/a/3bb4ee9/1/o/sjjm_S_571_r720P.mp4
 #EXTINF:0 type="video" tvg-logo="https://cms-imgp.jw-cdn.org/img/p/sjjm/univ/art/sjjm_univ_wss_661_sm.jpg",161. Hacer tu voluntad (con audiodescripciones)
@@ -25,3 +9,17 @@ https://cfp2.jw-cdn.org/a/e7d518/1/o/sjjm_S_507_r720P.mp4
 https://cfp2.jw-cdn.org/a/8c5b685/1/o/sjjm_S_546_r720P.mp4
 #EXTINF:0 type="video" tvg-logo="https://cms-imgp.jw-cdn.org/img/p/sjjm/univ/art/sjjm_univ_wss_639_sm.jpg",139. ¿Te ves en el nuevo mundo? (con audiodescripciones)
 https://cfp2.jw-cdn.org/a/4b291d/1/o/sjjm_S_639_r720P.mp4
+#EXTINF:0 type="video" tvg-logo="https://cms-imgp.jw-cdn.org/img/p/sjjm/univ/art/sjjm_univ_wss_549_sm.jpg",49. Alegremos el corazón de Jehová (con audiodescripciones)
+https://cfp2.jw-cdn.org/a/9b2bec/1/o/sjjm_S_549_r720P.mp4
+#EXTINF:0 type="video" tvg-logo="https://cms-imgp.jw-cdn.org/img/p/sjjm/univ/art/sjjm_univ_wss_653_sm.jpg",153. Por ti seré valiente (con audiodescripciones)
+https://cfp2.jw-cdn.org/a/94125b/1/o/sjjm_S_653_r720P.mp4
+#EXTINF:0 type="video" tvg-logo="https://cms-imgp.jw-cdn.org/img/p/jwb/201903/univ/art/jwb_univ_201903_wss_103_sm.jpg",Seamos neutrales en los eventos públicos (con audiodescripciones)
+https://cfp2.jw-cdn.org/a/d58298b/1/o/jwb_S_201903_103_r720P.mp4
+#EXTINF:0 type="video" tvg-logo="https://cms-imgp.jw-cdn.org/img/p/jwb/202005/univ/art/jwb_univ_202005_wss_103_sm.jpg",Aprendamos de ellos: Samuel (con audiodescripciones)
+https://cfp2.jw-cdn.org/a/77510bd/1/o/jwb_S_202005_103_r720P.mp4
+#EXTINF:0 type="video" tvg-logo="https://cms-imgp.jw-cdn.org/img/p/sjjm/univ/art/sjjm_univ_wss_633_sm.jpg",133. Sirvamos a Jehová en nuestra juventud (con audiodescripciones)
+https://cfp2.jw-cdn.org/a/024ad0/1/o/sjjm_S_633_r720P.mp4
+#EXTINF:0 type="video" tvg-logo="https://cms-imgp.jw-cdn.org/img/p/sjjm/univ/art/sjjm_univ_wss_643_sm.jpg",143. ¡Hay que seguir vigilantes! (con audiodescripciones)
+https://cfp2.jw-cdn.org/a/f1ed4b/1/o/sjjm_S_643_r720P.mp4
+#EXTINF:0 type="video" tvg-logo="https://cms-imgp.jw-cdn.org/img/p/sjjm/univ/art/sjjm_univ_wss_654_sm.jpg",154. Un amor sin final (con audiodescripciones)
+https://cfp2.jw-cdn.org/a/2807790/1/o/sjjm_S_654_r720P.mp4
