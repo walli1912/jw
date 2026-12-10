@@ -9340,6 +9340,22 @@
         "Programas espirituales / Programas especiales"
       ]
     },
+    "pub-jwb-144_S_2_VIDEO": {
+      "title": "Graduación de la clase 160 de la Escuela de Galaad: De primera mano",
+      "url": "https://cfp2.jw-cdn.org/a/02e88b/1/o/jwb-144_S_02_r720P.mp4",
+      "quality": "720p",
+      "categories": [
+        "Programas espirituales / Graduación de Galaad"
+      ]
+    },
+    "pub-jwb-144_S_8_VIDEO": {
+      "title": "Geoffrey Jackson: ¿Deberían preocuparse? (graduación de la clase 160 de la Escuela de Galaad)",
+      "url": "https://cfp2.jw-cdn.org/a/68bf7c/1/o/jwb-144_S_08_r720P.mp4",
+      "quality": "720p",
+      "categories": [
+        "Programas espirituales / Graduación de Galaad"
+      ]
+    },
     "pub-jwb-138_S_2_VIDEO": {
       "title": "Graduación de la clase 159 de la Escuela de Galaad: De primera mano",
       "url": "https://cfp2.jw-cdn.org/a/28db61d/1/o/jwb-138_S_02_r720P.mp4",
@@ -31182,6 +31198,22 @@
         "Videos con audiodescripciones / Nuestra organización"
       ]
     },
+    "pub-jwb-144_S_102_VIDEO": {
+      "title": "Graduación de la clase 160 de la Escuela de Galaad: De primera mano (con audiodescripciones)",
+      "url": "https://cfp2.jw-cdn.org/a/4afb1c/1/o/jwb-144_S_102_r720P.mp4",
+      "quality": "720p",
+      "categories": [
+        "Videos con audiodescripciones / Programas espirituales"
+      ]
+    },
+    "pub-jwb-144_S_108_VIDEO": {
+      "title": "Geoffrey Jackson: ¿Deberían preocuparse? (graduación de la clase 160 de la Escuela de Galaad) (con audiodescripciones)",
+      "url": "https://cfp2.jw-cdn.org/a/452e100/1/o/jwb-144_S_108_r720P.mp4",
+      "quality": "720p",
+      "categories": [
+        "Videos con audiodescripciones / Programas espirituales"
+      ]
+    },
     "pub-jwb-143_S_105_VIDEO": {
       "title": "John Ekrann: “Todos tropezamos muchas veces” (Sant. 3:2) (con audiodescripciones)",
       "url": "https://cfp2.jw-cdn.org/a/d41797/1/o/jwb-143_S_105_r720P.mp4",
@@ -34882,10 +34914,6 @@
       {
         "id": "pub-patv_S_3_VIDEO",
         "title": "Conoce las nuevas funciones de JW Library"
-      },
-      {
-        "id": "pub-ebtv_S_14_VIDEO",
-        "title": "Nuestro planeta tiene futuro"
       }
     ]
   }
