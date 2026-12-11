@@ -1,0 +1,18 @@
+{
+  "utc": "2026-12-11T06:00:03.505871+00:00",
+  "success": true,
+  "initial": false,
+  "added": [],
+  "removed": [],
+  "changed": [
+    "pub-jwb-144_S_101_VIDEO",
+    "pub-jwb-144_S_108_VIDEO",
+    "pub-jwb-144_S_1_VIDEO",
+    "pub-jwb-144_S_8_VIDEO"
+  ],
+  "new_categories": [],
+  "removed_categories": [],
+  "changed_showcases": [],
+  "total_videos": 4110,
+  "total_categories": 175
+}
