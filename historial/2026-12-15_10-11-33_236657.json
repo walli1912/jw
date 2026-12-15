@@ -1,0 +1,23 @@
+{
+  "utc": "2026-12-15T10:11:33.236657+00:00",
+  "success": true,
+  "initial": false,
+  "added": [],
+  "removed": [],
+  "changed": [
+    "pub-osg_S_16_VIDEO",
+    "pub-osg_S_516_VIDEO",
+    "pub-sjjm_S_507_VIDEO",
+    "pub-sjjm_S_546_VIDEO",
+    "pub-sjjm_S_571_VIDEO",
+    "pub-sjjm_S_628_VIDEO",
+    "pub-sjjm_S_635_VIDEO"
+  ],
+  "new_categories": [],
+  "removed_categories": [],
+  "changed_showcases": [
+    "FeaturedLibraryVideos"
+  ],
+  "total_videos": 4110,
+  "total_categories": 175
+}

@@ -16530,6 +16530,15 @@
         "Series / Seamos valientes al andar con Dios (videos)"
       ]
     },
+    "pub-osg_S_16_VIDEO": {
+      "title": "Contemplo ese día",
+      "url": "https://cfp2.jw-cdn.org/a/2025991e/3/o/osg_S_016_r720P.mp4",
+      "quality": "720p",
+      "categories": [
+        "Música / Canciones originales",
+        "Nuestras reuniones y ministerio / Reuniones semanales"
+      ]
+    },
     "pub-imv_S_5_VIDEO": {
       "title": "¿Quiénes son los testigos de Jehová?",
       "url": "https://cfp2.jw-cdn.org/a/1a6cfe/4/o/imv_S_05_r720P.mp4",
@@ -25371,14 +25380,6 @@
         "Música / Canciones originales"
       ]
     },
-    "pub-osg_S_16_VIDEO": {
-      "title": "Contemplo ese día",
-      "url": "https://cfp2.jw-cdn.org/a/2025991e/3/o/osg_S_016_r720P.mp4",
-      "quality": "720p",
-      "categories": [
-        "Música / Canciones originales"
-      ]
-    },
     "pub-osg_S_15_VIDEO": {
       "title": "Ten calma al decidir",
       "url": "https://cfp2.jw-cdn.org/a/7d5b4a/1/o/osg_S_015_r720P.mp4",
@@ -28064,51 +28065,6 @@
         "Entrevistas y experiencias / De nuestros archivos"
       ]
     },
-    "pub-sjjm_S_571_VIDEO": {
-      "title": "71. ¡Somos los guerreros de Jehová! (con audiodescripciones)",
-      "url": "https://cfp2.jw-cdn.org/a/3bb4ee9/1/o/sjjm_S_571_r720P.mp4",
-      "quality": "720p",
-      "categories": [
-        "Videos con audiodescripciones / Cantemos con gozo (para las reuniones)",
-        "Videos con audiodescripciones / Reuniones semanales"
-      ]
-    },
-    "pub-sjjm_S_661_VIDEO": {
-      "title": "161. Hacer tu voluntad (con audiodescripciones)",
-      "url": "https://cfp2.jw-cdn.org/a/ba6823/1/o/sjjm_S_661_r720P.mp4",
-      "quality": "720p",
-      "categories": [
-        "Videos con audiodescripciones / Cantemos con gozo (para las reuniones)",
-        "Videos con audiodescripciones / Reuniones semanales"
-      ]
-    },
-    "pub-sjjm_S_507_VIDEO": {
-      "title": "7. Jehová es mi fuerza y mi salvación (con audiodescripciones)",
-      "url": "https://cfp2.jw-cdn.org/a/e7d518/1/o/sjjm_S_507_r720P.mp4",
-      "quality": "720p",
-      "categories": [
-        "Videos con audiodescripciones / Cantemos con gozo (para las reuniones)",
-        "Videos con audiodescripciones / Reuniones semanales"
-      ]
-    },
-    "pub-sjjm_S_546_VIDEO": {
-      "title": "46. Gracias, Jehová (con audiodescripciones)",
-      "url": "https://cfp2.jw-cdn.org/a/8c5b685/1/o/sjjm_S_546_r720P.mp4",
-      "quality": "720p",
-      "categories": [
-        "Videos con audiodescripciones / Cantemos con gozo (para las reuniones)",
-        "Videos con audiodescripciones / Reuniones semanales"
-      ]
-    },
-    "pub-sjjm_S_639_VIDEO": {
-      "title": "139. ¿Te ves en el nuevo mundo? (con audiodescripciones)",
-      "url": "https://cfp2.jw-cdn.org/a/4b291d/1/o/sjjm_S_639_r720P.mp4",
-      "quality": "720p",
-      "categories": [
-        "Videos con audiodescripciones / Cantemos con gozo (para las reuniones)",
-        "Videos con audiodescripciones / Reuniones semanales"
-      ]
-    },
     "pub-sjjm_S_549_VIDEO": {
       "title": "49. Alegremos el corazón de Jehová (con audiodescripciones)",
       "url": "https://cfp2.jw-cdn.org/a/9b2bec/1/o/sjjm_S_549_r720P.mp4",
@@ -28167,6 +28123,51 @@
     "pub-sjjm_S_654_VIDEO": {
       "title": "154. Un amor sin final (con audiodescripciones)",
       "url": "https://cfp2.jw-cdn.org/a/2807790/1/o/sjjm_S_654_r720P.mp4",
+      "quality": "720p",
+      "categories": [
+        "Videos con audiodescripciones / Cantemos con gozo (para las reuniones)",
+        "Videos con audiodescripciones / Reuniones semanales"
+      ]
+    },
+    "pub-sjjm_S_628_VIDEO": {
+      "title": "128. Aguantemos hasta el fin (con audiodescripciones)",
+      "url": "https://cfp2.jw-cdn.org/a/4c5adf/1/o/sjjm_S_628_r720P.mp4",
+      "quality": "720p",
+      "categories": [
+        "Videos con audiodescripciones / Cantemos con gozo (para las reuniones)",
+        "Videos con audiodescripciones / Reuniones semanales"
+      ]
+    },
+    "pub-sjjm_S_639_VIDEO": {
+      "title": "139. ¿Te ves en el nuevo mundo? (con audiodescripciones)",
+      "url": "https://cfp2.jw-cdn.org/a/4b291d/1/o/sjjm_S_639_r720P.mp4",
+      "quality": "720p",
+      "categories": [
+        "Videos con audiodescripciones / Cantemos con gozo (para las reuniones)",
+        "Videos con audiodescripciones / Reuniones semanales"
+      ]
+    },
+    "pub-osg_S_516_VIDEO": {
+      "title": "Contemplo ese día (con audiodescripciones)",
+      "url": "https://cfp2.jw-cdn.org/a/b0cefdf/3/o/osg_S_516_r720P.mp4",
+      "quality": "720p",
+      "categories": [
+        "Videos con audiodescripciones / Canciones originales",
+        "Videos con audiodescripciones / Reuniones semanales"
+      ]
+    },
+    "pub-sjjm_S_635_VIDEO": {
+      "title": "135. Jehová te pide: “Sé sabio, hijo mío” (con audiodescripciones)",
+      "url": "https://cfp2.jw-cdn.org/a/19b783b/1/o/sjjm_S_635_r720P.mp4",
+      "quality": "720p",
+      "categories": [
+        "Videos con audiodescripciones / Cantemos con gozo (para las reuniones)",
+        "Videos con audiodescripciones / Reuniones semanales"
+      ]
+    },
+    "pub-sjjm_S_661_VIDEO": {
+      "title": "161. Hacer tu voluntad (con audiodescripciones)",
+      "url": "https://cfp2.jw-cdn.org/a/ba6823/1/o/sjjm_S_661_r720P.mp4",
       "quality": "720p",
       "categories": [
         "Videos con audiodescripciones / Cantemos con gozo (para las reuniones)",
@@ -30934,14 +30935,6 @@
         "Videos con audiodescripciones / Canciones originales"
       ]
     },
-    "pub-osg_S_516_VIDEO": {
-      "title": "Contemplo ese día (con audiodescripciones)",
-      "url": "https://cfp2.jw-cdn.org/a/b0cefdf/3/o/osg_S_516_r720P.mp4",
-      "quality": "720p",
-      "categories": [
-        "Videos con audiodescripciones / Canciones originales"
-      ]
-    },
     "pub-jwbrd_S_201502_102_VIDEO": {
       "title": "La hospitalidad en las asambleas internacionales (con audiodescripciones)",
       "url": "https://cfp2.jw-cdn.org/a/62845b/1/o/jwbrd_S_201502_102_r720P.mp4",
@@ -31831,6 +31824,14 @@
         "Videos con audiodescripciones / Cantemos con gozo (para las reuniones)"
       ]
     },
+    "pub-sjjm_S_507_VIDEO": {
+      "title": "7. Jehová es mi fuerza y mi salvación (con audiodescripciones)",
+      "url": "https://cfp2.jw-cdn.org/a/e7d518/1/o/sjjm_S_507_r720P.mp4",
+      "quality": "720p",
+      "categories": [
+        "Videos con audiodescripciones / Cantemos con gozo (para las reuniones)"
+      ]
+    },
     "pub-sjjm_S_508_VIDEO": {
       "title": "8. Jehová es mi Refugio (con audiodescripciones)",
       "url": "https://cfp2.jw-cdn.org/a/f4f1d47/1/o/sjjm_S_508_r720P.mp4",
@@ -32135,6 +32136,14 @@
         "Videos con audiodescripciones / Cantemos con gozo (para las reuniones)"
       ]
     },
+    "pub-sjjm_S_546_VIDEO": {
+      "title": "46. Gracias, Jehová (con audiodescripciones)",
+      "url": "https://cfp2.jw-cdn.org/a/8c5b685/1/o/sjjm_S_546_r720P.mp4",
+      "quality": "720p",
+      "categories": [
+        "Videos con audiodescripciones / Cantemos con gozo (para las reuniones)"
+      ]
+    },
     "pub-sjjm_S_547_VIDEO": {
       "title": "47. Oremos a Dios todos los días (con audiodescripciones)",
       "url": "https://cfp2.jw-cdn.org/a/1c75fc/1/o/sjjm_S_547_r720P.mp4",
@@ -32314,6 +32323,14 @@
     "pub-sjjm_S_570_VIDEO": {
       "title": "70. Busquemos a los merecedores (con audiodescripciones)",
       "url": "https://cfp2.jw-cdn.org/a/b5f172c/1/o/sjjm_S_570_r720P.mp4",
+      "quality": "720p",
+      "categories": [
+        "Videos con audiodescripciones / Cantemos con gozo (para las reuniones)"
+      ]
+    },
+    "pub-sjjm_S_571_VIDEO": {
+      "title": "71. ¡Somos los guerreros de Jehová! (con audiodescripciones)",
+      "url": "https://cfp2.jw-cdn.org/a/3bb4ee9/1/o/sjjm_S_571_r720P.mp4",
       "quality": "720p",
       "categories": [
         "Videos con audiodescripciones / Cantemos con gozo (para las reuniones)"
@@ -32767,14 +32784,6 @@
         "Videos con audiodescripciones / Cantemos con gozo (para las reuniones)"
       ]
     },
-    "pub-sjjm_S_628_VIDEO": {
-      "title": "128. Aguantemos hasta el fin (con audiodescripciones)",
-      "url": "https://cfp2.jw-cdn.org/a/4c5adf/1/o/sjjm_S_628_r720P.mp4",
-      "quality": "720p",
-      "categories": [
-        "Videos con audiodescripciones / Cantemos con gozo (para las reuniones)"
-      ]
-    },
     "pub-sjjm_S_629_VIDEO": {
       "title": "129. Servimos con aguante (con audiodescripciones)",
       "url": "https://cfp2.jw-cdn.org/a/e467f9d/1/o/sjjm_S_629_r720P.mp4",
@@ -32810,14 +32819,6 @@
     "pub-sjjm_S_634_VIDEO": {
       "title": "134. Los hijos son un regalo de Dios (con audiodescripciones)",
       "url": "https://cfp2.jw-cdn.org/a/cdb54a/1/o/sjjm_S_634_r720P.mp4",
-      "quality": "720p",
-      "categories": [
-        "Videos con audiodescripciones / Cantemos con gozo (para las reuniones)"
-      ]
-    },
-    "pub-sjjm_S_635_VIDEO": {
-      "title": "135. Jehová te pide: “Sé sabio, hijo mío” (con audiodescripciones)",
-      "url": "https://cfp2.jw-cdn.org/a/19b783b/1/o/sjjm_S_635_r720P.mp4",
       "quality": "720p",
       "categories": [
         "Videos con audiodescripciones / Cantemos con gozo (para las reuniones)"
@@ -34874,8 +34875,8 @@
   "showcases": {
     "FeaturedLibraryVideos": [
       {
-        "id": "pub-jwb-087_S_6_VIDEO",
-        "title": "DeJanerio Brown: El dolor no me quita la esperanza"
+        "id": "pub-ebtv_S_12_VIDEO",
+        "title": "¿Cuál es el origen de la Navidad?"
       }
     ],
     "LatestVideos": [
