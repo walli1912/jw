@@ -1,0 +1,18 @@
+{
+  "utc": "2026-12-16T21:16:20.306466+00:00",
+  "success": true,
+  "initial": false,
+  "added": [
+    "pub-jwb-145_S_107_VIDEO",
+    "pub-jwbai_S_201502_102_VIDEO"
+  ],
+  "removed": [],
+  "changed": [
+    "pub-jwbai_S_201502_2_VIDEO"
+  ],
+  "new_categories": [],
+  "removed_categories": [],
+  "changed_showcases": [],
+  "total_videos": 4113,
+  "total_categories": 175
+}

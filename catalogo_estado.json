@@ -21863,7 +21863,7 @@
     },
     "pub-jwbai_S_201502_2_VIDEO": {
       "title": "Nuestros hermanos mayores son de enorme valor",
-      "url": "https://cfp2.jw-cdn.org/a/ee14206/1/o/jwbai_S_201502_02_r720P.mp4",
+      "url": "https://cfp2.jw-cdn.org/a/4478cfc/1/o/jwbai_S_201502_02_r720P.mp4",
       "quality": "720p",
       "categories": [
         "La Biblia / Siga los consejos de la Biblia"
@@ -28753,6 +28753,14 @@
         "Videos con audiodescripciones / Un día en la vida de..."
       ]
     },
+    "pub-jwbai_S_201502_102_VIDEO": {
+      "title": "Nuestros hermanos mayores son de enorme valor (con audiodescripciones)",
+      "url": "https://cfp2.jw-cdn.org/a/403c7b8/1/o/jwbai_S_201502_102_r720P.mp4",
+      "quality": "720p",
+      "categories": [
+        "Videos con audiodescripciones / Siga los consejos de la Biblia"
+      ]
+    },
     "pub-jwbai_S_201511_101_VIDEO": {
       "title": "Animemos a los inactivos (con audiodescripciones)",
       "url": "https://cfp2.jw-cdn.org/a/58aaa5/1/o/jwbai_S_201511_101_r720P.mp4",
@@ -30941,6 +30949,14 @@
       "quality": "720p",
       "categories": [
         "Videos con audiodescripciones / Canciones originales"
+      ]
+    },
+    "pub-jwb-145_S_107_VIDEO": {
+      "title": "“Las obras de tus manos” nos llenan de alegría (con audiodescripciones)",
+      "url": "https://cfp2.jw-cdn.org/a/483387c/1/o/jwb-145_S_107_r720P.mp4",
+      "quality": "720p",
+      "categories": [
+        "Videos con audiodescripciones / Qué hacemos"
       ]
     },
     "pub-jwbrd_S_201502_102_VIDEO": {

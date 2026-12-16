@@ -11,7 +11,7 @@ https://walli1912.github.io/jw/listas/VODStudioAD.m3u
 #EXTINF:0 type="playlist" description="Cantidad: 3",Un día en la vida de...
 #EXTSIZE: Medium
 https://walli1912.github.io/jw/listas/SeriesADayInTheLifeOfAD.m3u
-#EXTINF:0 type="playlist" description="Cantidad: 32",Siga los consejos de la Biblia
+#EXTINF:0 type="playlist" description="Cantidad: 33",Siga los consejos de la Biblia
 #EXTSIZE: Medium
 https://walli1912.github.io/jw/listas/VODBiblePrinciplesAD.m3u
 #EXTINF:0 type="playlist" description="Cantidad: 3",Hazte amigo de Jehová (canciones)
@@ -74,7 +74,7 @@ https://walli1912.github.io/jw/listas/OrgAccomplishmentsAD.m3u
 #EXTINF:0 type="playlist" description="Cantidad: 26",Canciones originales
 #EXTSIZE: Medium
 https://walli1912.github.io/jw/listas/VODOriginalSongsAD.m3u
-#EXTINF:0 type="playlist" description="Cantidad: 10",Qué hacemos
+#EXTINF:0 type="playlist" description="Cantidad: 11",Qué hacemos
 #EXTSIZE: Medium
 https://walli1912.github.io/jw/listas/VODOurActivitiesAD.m3u
 #EXTINF:0 type="playlist" description="Cantidad: 8",Del pasado al presente
