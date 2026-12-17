@@ -23,13 +23,13 @@ https://walli1912.github.io/jw/listas/VODMinistry.m3u
 #EXTINF:0 type="playlist" description="Cantidad: 163",Nuestra organización
 #EXTSIZE: Medium
 https://walli1912.github.io/jw/listas/VODOurOrganization.m3u
-#EXTINF:0 type="playlist" description="Cantidad: 371",La Biblia
+#EXTINF:0 type="playlist" description="Cantidad: 372",La Biblia
 #EXTSIZE: Medium
 https://walli1912.github.io/jw/listas/VODBible.m3u
 #EXTINF:0 type="playlist" description="Cantidad: 63",Producciones audiovisuales
 #EXTSIZE: Medium
 https://walli1912.github.io/jw/listas/VODMovies.m3u
-#EXTINF:0 type="playlist" description="Cantidad: 729",Series
+#EXTINF:0 type="playlist" description="Cantidad: 730",Series
 #EXTSIZE: Medium
 https://walli1912.github.io/jw/listas/VODSeries.m3u
 #EXTINF:0 type="playlist" description="Cantidad: 433",Música

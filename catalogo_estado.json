@@ -20997,6 +20997,15 @@
         "Series / Descubramos más tesoros"
       ]
     },
+    "pub-ebtv_S_15_VIDEO": {
+      "title": "¿Qué es el espíritu santo?",
+      "url": "https://cfp2.jw-cdn.org/a/99bce8e/1/o/ebtv_S_15_r720P.mp4",
+      "quality": "720p",
+      "categories": [
+        "La Biblia / Enseñanzas bíblicas",
+        "Series / Enseñanzas importantes de la Biblia"
+      ]
+    },
     "docid-501100015_S_1_VIDEO": {
       "title": "Cuando muere alguien a quien queremos",
       "url": "https://cfp2.jw-cdn.org/a/3f7cba5/2/o/501100015_S_cnt_1_r720P.mp4",
@@ -33162,7 +33171,7 @@
     },
     "pub-whbs_S_101_VIDEO": {
       "title": "¿Cómo son nuestros cursos bíblicos? (con audiodescripciones)",
-      "url": "https://cfp2.jw-cdn.org/a/1269b8/1/o/whbs_S_101_r720P.mp4",
+      "url": "https://cfp2.jw-cdn.org/a/1269b8/2/o/whbs_S_101_r720P.mp4",
       "quality": "720p",
       "categories": [
         "Videos con audiodescripciones / Ayudas para la predicación"
@@ -34904,6 +34913,10 @@
       }
     ],
     "LatestVideos": [
+      {
+        "id": "pub-ebtv_S_15_VIDEO",
+        "title": "¿Qué es el espíritu santo?"
+      },
       {
         "id": "pub-pk_S_62_VIDEO",
         "title": "Hazte amigo de Jehová | Avance: No tengas miedo"

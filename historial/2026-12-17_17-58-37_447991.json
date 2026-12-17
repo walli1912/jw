@@ -1,0 +1,19 @@
+{
+  "utc": "2026-12-17T17:58:37.447991+00:00",
+  "success": true,
+  "initial": false,
+  "added": [
+    "pub-ebtv_S_15_VIDEO"
+  ],
+  "removed": [],
+  "changed": [
+    "pub-whbs_S_101_VIDEO"
+  ],
+  "new_categories": [],
+  "removed_categories": [],
+  "changed_showcases": [
+    "LatestVideos"
+  ],
+  "total_videos": 4114,
+  "total_categories": 175
+}
