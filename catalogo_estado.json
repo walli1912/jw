@@ -5590,6 +5590,22 @@
         "Programas espirituales / Asamblea regional 2014 | Sigamos buscando primero el Reino de Dios"
       ]
     },
+    "pub-jwbvod26_S_54_VIDEO": {
+      "title": "Nicholas Ahladis: Principios que nos ayudan a capacitar a otros (2 Tim. 2:24)",
+      "url": "https://cfp2.jw-cdn.org/a/674d77/1/o/jwbvod26_S_54_r720P.mp4",
+      "quality": "720p",
+      "categories": [
+        "Programas espirituales / Adoración matutina"
+      ]
+    },
+    "pub-jwbvod26_S_49_VIDEO": {
+      "title": "Stephen Lett: Joven, no te dejes engañar por el Diablo (Sal. 119:9)",
+      "url": "https://cfp2.jw-cdn.org/a/1dafe1/1/o/jwbvod26_S_49_r720P.mp4",
+      "quality": "720p",
+      "categories": [
+        "Programas espirituales / Adoración matutina"
+      ]
+    },
     "pub-jwbvod26_S_52_VIDEO": {
       "title": "Alex Reinmueller: Jehová nos cubre con su aprobación como con un escudo (Sal. 5:12)",
       "url": "https://cfp2.jw-cdn.org/a/44c3442/1/o/jwbvod26_S_52_r720P.mp4",
@@ -34913,6 +34929,14 @@
       }
     ],
     "LatestVideos": [
+      {
+        "id": "pub-jwbvod26_S_49_VIDEO",
+        "title": "Stephen Lett: Joven, no te dejes engañar por el Diablo (Sal. 119:9)"
+      },
+      {
+        "id": "pub-jwbvod26_S_54_VIDEO",
+        "title": "Nicholas Ahladis: Principios que nos ayudan a capacitar a otros (2 Tim. 2:24)"
+      },
       {
         "id": "pub-ebtv_S_15_VIDEO",
         "title": "¿Qué es el espíritu santo?"

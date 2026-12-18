@@ -1,0 +1,18 @@
+{
+  "utc": "2026-12-18T17:46:54.253454+00:00",
+  "success": true,
+  "initial": false,
+  "added": [
+    "pub-jwbvod26_S_49_VIDEO",
+    "pub-jwbvod26_S_54_VIDEO"
+  ],
+  "removed": [],
+  "changed": [],
+  "new_categories": [],
+  "removed_categories": [],
+  "changed_showcases": [
+    "LatestVideos"
+  ],
+  "total_videos": 4116,
+  "total_categories": 175
+}
