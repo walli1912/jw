@@ -1,0 +1,38 @@
+{
+  "utc": "2026-12-21T21:11:46.424228+00:00",
+  "success": true,
+  "initial": false,
+  "added": [
+    "pub-jwb-144_S_103_VIDEO",
+    "pub-jwb-144_S_104_VIDEO",
+    "pub-jwb-144_S_105_VIDEO",
+    "pub-jwb-144_S_106_VIDEO",
+    "pub-jwb-144_S_107_VIDEO",
+    "pub-jwb-144_S_3_VIDEO",
+    "pub-jwb-144_S_4_VIDEO",
+    "pub-jwb-144_S_5_VIDEO",
+    "pub-jwb-144_S_6_VIDEO",
+    "pub-jwb-144_S_7_VIDEO"
+  ],
+  "removed": [],
+  "changed": [
+    "pub-jwb-115_S_7_VIDEO",
+    "pub-jwb_S_201903_103_VIDEO",
+    "pub-jwb_S_201903_3_VIDEO",
+    "pub-jwb_S_202005_103_VIDEO",
+    "pub-sjjm_S_549_VIDEO",
+    "pub-sjjm_S_560_VIDEO",
+    "pub-sjjm_S_619_VIDEO",
+    "pub-sjjm_S_633_VIDEO",
+    "pub-sjjm_S_643_VIDEO",
+    "pub-sjjm_S_653_VIDEO"
+  ],
+  "new_categories": [],
+  "removed_categories": [],
+  "changed_showcases": [
+    "FeaturedLibraryVideos",
+    "LatestVideos"
+  ],
+  "total_videos": 4126,
+  "total_categories": 175
+}
