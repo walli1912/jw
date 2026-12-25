@@ -713,9 +713,9 @@
         "Programas espirituales / Graduación de Galaad"
       ]
     },
-    "docid-1112024071_S_1_VIDEO": {
-      "title": "2026 | Informe 7 del Cuerpo Gobernante",
-      "url": "https://cfp2.jw-cdn.org/a/30ab409/3/o/1112024071_S_cnt_1_r720P.mp4",
+    "docid-1112024073_S_1_VIDEO": {
+      "title": "2026 | Informe 8 del Cuerpo Gobernante",
+      "url": "https://cfp2.jw-cdn.org/a/8f2257f/1/o/1112024073_S_cnt_1_r720P.mp4",
       "quality": "720p",
       "categories": [
         "JW Broadcasting / Destacados",
@@ -2189,6 +2189,14 @@
       "categories": [
         "JW Broadcasting / Noticias y anuncios",
         "Qué hacemos / Obras de construcción"
+      ]
+    },
+    "docid-1112024071_S_1_VIDEO": {
+      "title": "2026 | Informe 7 del Cuerpo Gobernante",
+      "url": "https://cfp2.jw-cdn.org/a/30ab409/3/o/1112024071_S_cnt_1_r720P.mp4",
+      "quality": "720p",
+      "categories": [
+        "JW Broadcasting / Noticias y anuncios"
       ]
     },
     "docid-1112024060_S_1_VIDEO": {
@@ -5588,6 +5596,22 @@
         "Familia / Producciones audiovisuales",
         "Producciones audiovisuales / De la actualidad",
         "Programas espirituales / Asamblea regional 2014 | Sigamos buscando primero el Reino de Dios"
+      ]
+    },
+    "pub-jwbvod26_S_56_VIDEO": {
+      "title": "Geoffrey Jackson: El verdadero perdón viene de Jehová (Sal. 130:3, 4)",
+      "url": "https://cfp2.jw-cdn.org/a/8ac31c3/1/o/jwbvod26_S_56_r720P.mp4",
+      "quality": "720p",
+      "categories": [
+        "Programas espirituales / Adoración matutina"
+      ]
+    },
+    "pub-jwbvod26_S_53_VIDEO": {
+      "title": "Anthony Griffin: ¿Oímos la voz del que nos habla? (Hech. 22:9)",
+      "url": "https://cfp2.jw-cdn.org/a/53edb8/1/o/jwbvod26_S_53_r720P.mp4",
+      "quality": "720p",
+      "categories": [
+        "Programas espirituales / Adoración matutina"
       ]
     },
     "pub-jwbvod26_S_54_VIDEO": {
@@ -28295,6 +28319,14 @@
         "Videos con audiodescripciones / Las buenas noticias según Jesús"
       ]
     },
+    "docid-1112024073_S_124_VIDEO": {
+      "title": "2026 | Informe 8 del Cuerpo Gobernante (con audiodescripciones)",
+      "url": "https://cfp2.jw-cdn.org/a/3e082f/1/o/1112024073_S_cnt_124_r720P.mp4",
+      "quality": "720p",
+      "categories": [
+        "Videos con audiodescripciones / JW Broadcasting"
+      ]
+    },
     "pub-jwban_S_201608_101_VIDEO": {
       "title": "Al que es leal tú le demuestras lealtad (con audiodescripciones)",
       "url": "https://cfp2.jw-cdn.org/a/b410b1/1/o/jwban_S_201608_101_r720P.mp4",
@@ -35033,6 +35065,18 @@
       }
     ],
     "LatestVideos": [
+      {
+        "id": "docid-1112024073_S_1_VIDEO",
+        "title": "2026 | Informe 8 del Cuerpo Gobernante"
+      },
+      {
+        "id": "pub-jwbvod26_S_53_VIDEO",
+        "title": "Anthony Griffin: ¿Oímos la voz del que nos habla? (Hech. 22:9)"
+      },
+      {
+        "id": "pub-jwbvod26_S_56_VIDEO",
+        "title": "Geoffrey Jackson: El verdadero perdón viene de Jehová (Sal. 130:3, 4)"
+      },
       {
         "id": "pub-jwb-144_S_3_VIDEO",
         "title": "David Schafer: Él vino para dar (graduación de la clase 160 de la Escuela de Galaad)"

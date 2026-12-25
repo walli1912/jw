@@ -1,5 +1,5 @@
 #EXTM3U size="medium"
-#EXTINF:0 type="playlist" description="Cantidad: 262",JW Broadcasting
+#EXTINF:0 type="playlist" description="Cantidad: 263",JW Broadcasting
 #EXTSIZE: Medium
 https://walli1912.github.io/jw/listas/VODStudio.m3u
 #EXTINF:0 type="playlist" description="Cantidad: 152",Niños
@@ -11,7 +11,7 @@ https://walli1912.github.io/jw/listas/VODTeenagers.m3u
 #EXTINF:0 type="playlist" description="Cantidad: 65",Familia
 #EXTSIZE: Medium
 https://walli1912.github.io/jw/listas/VODFamily.m3u
-#EXTINF:0 type="playlist" description="Cantidad: 1223",Programas espirituales
+#EXTINF:0 type="playlist" description="Cantidad: 1225",Programas espirituales
 #EXTSIZE: Medium
 https://walli1912.github.io/jw/listas/VODProgramsEvents.m3u
 #EXTINF:0 type="playlist" description="Cantidad: 174",Qué hacemos
@@ -38,6 +38,6 @@ https://walli1912.github.io/jw/listas/VODMusicVideos.m3u
 #EXTINF:0 type="playlist" description="Cantidad: 359",Entrevistas y experiencias
 #EXTSIZE: Medium
 https://walli1912.github.io/jw/listas/VODIntExp.m3u
-#EXTINF:0 type="playlist" description="Cantidad: 853",Videos con audiodescripciones
+#EXTINF:0 type="playlist" description="Cantidad: 854",Videos con audiodescripciones
 #EXTSIZE: Medium
 https://walli1912.github.io/jw/listas/VODAudioDescriptions.m3u
