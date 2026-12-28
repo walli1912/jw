@@ -1,16 +1,4 @@
 #EXTM3U size="medium"
-#EXTINF:0 type="video" tvg-logo="https://cms-imgp.jw-cdn.org/img/p/sjjm/univ/art/sjjm_univ_wss_628_sm.jpg",128. Aguantemos hasta el fin (con audiodescripciones)
-https://cfp2.jw-cdn.org/a/4c5adf/1/o/sjjm_S_628_r720P.mp4
-#EXTINF:0 type="video" tvg-logo="https://cms-imgp.jw-cdn.org/img/p/sjjm/univ/art/sjjm_univ_wss_639_sm.jpg",139. ¿Te ves en el nuevo mundo? (con audiodescripciones)
-https://cfp2.jw-cdn.org/a/4b291d/1/o/sjjm_S_639_r720P.mp4
-#EXTINF:0 type="video" tvg-logo="https://cms-imgp.jw-cdn.org/img/p/osg/univ/art/osg_univ_wss_516_sm.jpg",Contemplo ese día (con audiodescripciones)
-https://cfp2.jw-cdn.org/a/b0cefdf/3/o/osg_S_516_r720P.mp4
-#EXTINF:0 type="video" tvg-logo="https://cms-imgp.jw-cdn.org/img/p/sjjm/univ/art/sjjm_univ_wss_654_sm.jpg",154. Un amor sin final (con audiodescripciones)
-https://cfp2.jw-cdn.org/a/2807790/1/o/sjjm_S_654_r720P.mp4
-#EXTINF:0 type="video" tvg-logo="https://cms-imgp.jw-cdn.org/img/p/sjjm/univ/art/sjjm_univ_wss_635_sm.jpg",135. Jehová te pide: “Sé sabio; hijo mío” (con audiodescripciones)
-https://cfp2.jw-cdn.org/a/19b783b/1/o/sjjm_S_635_r720P.mp4
-#EXTINF:0 type="video" tvg-logo="https://cms-imgp.jw-cdn.org/img/p/sjjm/univ/art/sjjm_univ_wss_661_sm.jpg",161. Hacer tu voluntad (con audiodescripciones)
-https://cfp2.jw-cdn.org/a/ba6823/1/o/sjjm_S_661_r720P.mp4
 #EXTINF:0 type="video" tvg-logo="https://cms-imgp.jw-cdn.org/img/p/sjjm/univ/art/sjjm_univ_wss_619_sm.jpg",119. Necesitamos una fe fuerte (con audiodescripciones)
 https://cfp2.jw-cdn.org/a/fbba99/1/o/sjjm_S_619_r720P.mp4
 #EXTINF:0 type="video" tvg-logo="https://cms-imgp.jw-cdn.org/img/p/sjjm/univ/art/sjjm_univ_wss_560_sm.jpg",60. Hay vidas en juego (con audiodescripciones)
@@ -19,7 +7,21 @@ https://cfp2.jw-cdn.org/a/ab774e/1/o/sjjm_S_560_r720P.mp4
 https://cfp2.jw-cdn.org/a/de36654/1/o/jwb-115_S_107_r720P.mp4
 #EXTINF:0 type="video" tvg-logo="https://cms-imgp.jw-cdn.org/img/p/pkon/univ/art/pkon_univ_wss_124_sm.jpg",Quiero ser como David (con audiodescripciones)
 https://cfp2.jw-cdn.org/a/901b206/1/o/pkon_S_124_r720P.mp4
+#EXTINF:0 type="video" tvg-logo="https://cms-imgp.jw-cdn.org/img/p/sjjm/univ/art/sjjm_univ_wss_635_sm.jpg",135. Jehová te pide: “Sé sabio; hijo mío” (con audiodescripciones)
+https://cfp2.jw-cdn.org/a/19b783b/1/o/sjjm_S_635_r720P.mp4
 #EXTINF:0 type="video" tvg-logo="https://cms-imgp.jw-cdn.org/img/p/sjjm/univ/art/sjjm_univ_wss_662_sm.jpg",162. Mi necesidad espiritual (con audiodescripciones)
 https://cfp2.jw-cdn.org/a/4a4f1e9/1/o/sjjm_S_662_r720P.mp4
 #EXTINF:0 type="video" tvg-logo="https://cms-imgp.jw-cdn.org/img/p/sjjm/univ/art/sjjm_univ_wss_594_sm.jpg",94. Agradecidos por la Palabra de Dios (con audiodescripciones)
 https://cfp2.jw-cdn.org/a/534b3d/1/o/sjjm_S_594_r720P.mp4
+#EXTINF:0 type="video" tvg-logo="https://cms-imgp.jw-cdn.org/img/p/sjjm/univ/art/sjjm_univ_wss_583_sm.jpg",83. “De casa en casa” (con audiodescripciones)
+https://cfp2.jw-cdn.org/a/45d5f6/1/o/sjjm_S_583_r720P.mp4
+#EXTINF:0 type="video" tvg-logo="https://cms-imgp.jw-cdn.org/img/p/sjjm/univ/art/sjjm_univ_wss_502_sm.jpg",2. Tu nombre es Jehová (con audiodescripciones)
+https://cfp2.jw-cdn.org/a/0fc98a/3/o/sjjm_S_502_r720P.mp4
+#EXTINF:0 type="video" tvg-logo="https://cms-imgp.jw-cdn.org/img/p/1112024073/univ/art/1112024073_univ_wss_124_sm.jpg",2026 | Informe 8 del Cuerpo Gobernante (con audiodescripciones)
+https://cfp2.jw-cdn.org/a/3e082f/1/o/1112024073_S_cnt_124_r720P.mp4
+#EXTINF:0 type="video" tvg-logo="https://cms-imgp.jw-cdn.org/img/p/sjjm/univ/art/sjjm_univ_wss_664_sm.jpg",164. Confiar en ti (con audiodescripciones)
+https://cfp2.jw-cdn.org/a/85e51ca/2/o/sjjm_S_664_r720P.mp4
+#EXTINF:0 type="video" tvg-logo="https://cms-imgp.jw-cdn.org/img/p/sjjm/univ/art/sjjm_univ_wss_536_sm.jpg",36. Cuidemos nuestro corazón (con audiodescripciones)
+https://cfp2.jw-cdn.org/a/a64a1e/1/o/sjjm_S_536_r720P.mp4
+#EXTINF:0 type="video" tvg-logo="https://cms-imgp.jw-cdn.org/img/p/sjjm/univ/art/sjjm_univ_wss_659_sm.jpg",159. Demos gloria a Jehová (con audiodescripciones)
+https://cfp2.jw-cdn.org/a/7e54241/1/o/sjjm_S_659_r720P.mp4

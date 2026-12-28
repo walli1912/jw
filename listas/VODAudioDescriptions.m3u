@@ -1,5 +1,5 @@
 #EXTM3U size="medium"
-#EXTINF:0 type="playlist" description="Cantidad: 12",Reuniones semanales
+#EXTINF:0 type="playlist" description="Cantidad: 13",Reuniones semanales
 #EXTSIZE: Medium
 https://walli1912.github.io/jw/listas/VODMidweekMeetingAD.m3u
 #EXTINF:0 type="playlist" description="Cantidad: 6",Las buenas noticias según Jesús
@@ -29,7 +29,7 @@ https://walli1912.github.io/jw/listas/VODDramasAD.m3u
 #EXTINF:0 type="playlist" description="Cantidad: 66",Disfrute de la vida (videos)
 #EXTSIZE: Medium
 https://walli1912.github.io/jw/listas/VODLFFVideosAD.m3u
-#EXTINF:0 type="playlist" description="Cantidad: 7",Enseñanzas importantes de la Biblia
+#EXTINF:0 type="playlist" description="Cantidad: 10",Enseñanzas importantes de la Biblia
 #EXTSIZE: Medium
 https://walli1912.github.io/jw/listas/VODSeriesBibleTeachingsAD.m3u
 #EXTINF:0 type="playlist" description="Cantidad: 3",Familia

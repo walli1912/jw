@@ -17,7 +17,7 @@ https://walli1912.github.io/jw/listas/VODProgramsEvents.m3u
 #EXTINF:0 type="playlist" description="Cantidad: 174",Qué hacemos
 #EXTSIZE: Medium
 https://walli1912.github.io/jw/listas/VODOurActivities.m3u
-#EXTINF:0 type="playlist" description="Cantidad: 376",Nuestras reuniones y ministerio
+#EXTINF:0 type="playlist" description="Cantidad: 377",Nuestras reuniones y ministerio
 #EXTSIZE: Medium
 https://walli1912.github.io/jw/listas/VODMinistry.m3u
 #EXTINF:0 type="playlist" description="Cantidad: 163",Nuestra organización
@@ -38,6 +38,6 @@ https://walli1912.github.io/jw/listas/VODMusicVideos.m3u
 #EXTINF:0 type="playlist" description="Cantidad: 359",Entrevistas y experiencias
 #EXTSIZE: Medium
 https://walli1912.github.io/jw/listas/VODIntExp.m3u
-#EXTINF:0 type="playlist" description="Cantidad: 854",Videos con audiodescripciones
+#EXTINF:0 type="playlist" description="Cantidad: 857",Videos con audiodescripciones
 #EXTSIZE: Medium
 https://walli1912.github.io/jw/listas/VODAudioDescriptions.m3u
